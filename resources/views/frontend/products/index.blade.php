@@ -134,7 +134,7 @@
 
                     <!-- Product Grid -->
                     <div class="lg:col-span-3">
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
                             @foreach($products as $product)
                                 <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 overflow-hidden group flex flex-col h-full">
                                     <div class="relative h-64 bg-gray-100 overflow-hidden">

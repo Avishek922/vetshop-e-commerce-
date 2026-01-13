@@ -100,7 +100,7 @@
                 <h2 class="text-3xl font-extrabold tracking-tight text-red-900">🔥 Limited Time Offers</h2>
                 <a href="{{ route('products.index', ['sort' => 'price_low']) }}" class="text-sm font-medium text-red-600 hover:text-red-500">View all offers <span aria-hidden="true"> &rarr;</span></a>
             </div>
-            <div class="grid grid-cols-1 gap-y-10 sm:grid-cols-2 gap-x-6 lg:grid-cols-4 xl:gap-x-8">
+            <div class="grid grid-cols-2 gap-y-10 sm:grid-cols-2 gap-x-6 lg:grid-cols-4 xl:gap-x-8">
                 @foreach($offerProducts as $product)
                     <div class="group relative bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-shadow">
                         <div class="aspect-w-1 aspect-h-1 w-full overflow-hidden rounded-md bg-gray-200 group-hover:opacity-75 lg:aspect-none lg:h-80">
@@ -158,7 +158,7 @@
                  </div>
             </div>
            
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 @forelse($featuredProducts as $product)
                     <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 overflow-hidden group flex flex-col h-full">
                         <div class="relative h-64 bg-gray-100 overflow-hidden">

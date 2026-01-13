@@ -91,7 +91,7 @@ class DatabaseSeeder extends Seeder
             'is_active' => true,
         ]);
 
-       /*  // Categories
+        // Categories
         $categories = Category::factory(5)->create();
 
         // Products
@@ -99,7 +99,7 @@ class DatabaseSeeder extends Seeder
             Product::factory(5)->create([
                 'category_id' => $category->id
             ]);
-        } */
+        } 
 
         // Pages
         $this->call(PageSeeder::class);
