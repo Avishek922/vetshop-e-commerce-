@@ -29,7 +29,7 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                         <div class="p-4">
                             <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Mission</h2>
-                            <p class="text-gray-600 leading-relaxed text-lg">At Veterinary Bazaar, we are dedicated to providing the highest quality veterinary supplies and pet care products to ensure the health and happiness of your beloved companions. Our mission is to bridge the gap between premium care and accessibility, making top-tier veterinary products available to everyone.</p>
+                            <p class="text-gray-600 leading-relaxed text-lg">At Veterinary Bazzar, we are dedicated to providing the highest quality veterinary supplies and pet care products to ensure the health and happiness of your beloved companions. Our mission is to bridge the gap between premium care and accessibility, making top-tier veterinary products available to everyone.</p>
                         </div>
                         <div class="p-4">
                             <img src="{{ asset('images/about/vet-clinic-care.png') }}" alt="Veterinary Care" class="rounded-xl shadow-2xl w-full h-auto transform hover:scale-105 transition duration-500">
@@ -43,7 +43,7 @@
                         </div>
                         <div class="order-1 md:order-2 p-4">
                             <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
-                            <p class="text-gray-600 leading-relaxed text-lg">Founded by a team of passionate veterinary professionals and pet lovers, Veterinary Bazaar started as a small local clinic supply store. Today, we have grown into a comprehensive online marketplace, serving thousands of veterinarians and pet owners across the country.</p>
+                            <p class="text-gray-600 leading-relaxed text-lg">Founded by a team of passionate veterinary professionals and pet lovers, Veterinary Bazzar started as a small local clinic supply store. Today, we have grown into a comprehensive online marketplace, serving thousands of veterinarians and pet owners across the country.</p>
                         </div>
                     </div>
 
@@ -51,7 +51,7 @@
                     <div class="mt-20 pt-10 border-t border-gray-100">
                         <div class="text-center mb-12">
                             <h2 class="text-3xl font-bold text-gray-900">Visit Our Store</h2>
-                            <p class="mt-4 text-lg text-gray-600">Located in the heart of Kathmandu, we're here to serve you and your pets.</p>
+                            <p class="mt-4 text-lg text-gray-600">Located in the heart of Parsa, we're here to serve you and your pets.</p>
                         </div>
                         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
                             <div class="bg-primary-50 p-8 rounded-2xl shadow-sm border border-primary-100 h-full">
@@ -62,15 +62,15 @@
                                 <div class="space-y-4 text-gray-700">
                                     <p class="flex items-start">
                                         <span class="font-semibold w-24">Address:</span>
-                                        <span>Kathmandu, Nepal<br>Veterinary Plaza, 5th Floor</span>
+                                        <span>Birgunj 17, Nepal<br>Veterinary Shop,Allau Chowk</span>
                                     </p>
                                     <p class="flex items-start">
-                                        <span class="font-semibold w-24">Hours:</span>
+                                        <span class="font-semibold w-24">Delivery Hours:</span>
                                         <span>Sun - Fri: 10:00 AM - 6:00 PM<br>Sat: Closed</span>
                                     </p>
                                     <p class="flex items-start">
                                         <span class="font-semibold w-24">Phone:</span>
-                                        <span>+977-9700023669</span>
+                                        <span>+977-9700023669<br>+977-9815230018</span>
                                     </p>
                                     
                                     {{-- Social Media Links --}}
@@ -98,7 +98,7 @@
                             </div>
                             <div class="lg:col-span-2 overflow-hidden rounded-2xl shadow-lg border border-gray-100 h-[350px]">
                                 <iframe 
-                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.814324063462!2d85.312328!3d27.708942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb190000000001%3A0x0!2zMjfCsDQyJzMyLjIiTiA4NcKwMTgnNDQuNCJF!5e0!3m2!1sen!2snp!4v1700000000000!5m2!1sen!2snp" 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d994.5799830566383!2d84.84137120743401!3d27.026856445886498!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399357f236a4eed1%3A0xa1b1a61193800a1c!2sAlau%20Bazar!5e1!3m2!1sen!2snp!4v1768410141212!5m2!1sen!2snp" 
                                     width="100%" 
                                     height="100%" 
                                     style="border:0;" 
@@ -181,7 +181,7 @@
                                     </p>
                                     <p class="flex items-start">
                                         <span class="font-semibold w-24">Phone:</span>
-                                        <span>+977-9700023669</span>
+                                        <span>+977-9700023669<br>+977-9815230018</span>
                                     </p>
 
 
@@ -211,7 +211,7 @@
                             </div>
                             <div class="lg:col-span-2 overflow-hidden rounded-2xl shadow-lg border border-gray-100 h-[350px]">
                                 <iframe 
-                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.814324063462!2d85.312328!3d27.708942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb190000000001%3A0x0!2zMjfCsDQyJzMyLjIiTiA4NcKwMTgnNDQuNCJF!5e0!3m2!1sen!2snp!4v1700000000000!5m2!1sen!2snp" 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d994.5799830566383!2d84.84137120743401!3d27.026856445886498!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399357f236a4eed1%3A0xa1b1a61193800a1c!2sAlau%20Bazar!5e1!3m2!1sen!2snp!4v1768410141212!5m2!1sen!2snp" 
                                     width="100%" 
                                     height="100%" 
                                     style="border:0;" 

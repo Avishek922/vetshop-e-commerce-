@@ -78,7 +78,7 @@ class PageSeeder extends Seeder
                                     </div>
                                     <div>
                                         <h3 class="font-semibold text-gray-900">Phone Number</h3>
-                                        <p class="text-gray-600">+977-1-4XXXXXX<br>+977-98XXXXXXXX</p>
+                                        <p class="text-gray-600">+977-9700023669<br>+977-9815230018</p>
                                     </div>
                                 </div>
                             </div>

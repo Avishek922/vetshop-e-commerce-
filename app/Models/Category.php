@@ -25,4 +25,18 @@ class Category extends Model
     {
         return $this->hasMany(Product::class);
     }
+
+    /**
+     * Get all category IDs including this category and all its descendants
+     */
+    public function getAllCategoryIds()
+    {
+        $ids = [$this->id];
+        
+        foreach ($this->children as $child) {
+            $ids = array_merge($ids, $child->getAllCategoryIds());
+        }
+        
+        return $ids;
+    }
 }

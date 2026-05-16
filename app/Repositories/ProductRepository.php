@@ -61,6 +61,11 @@ class ProductRepository implements ProductRepositoryInterface
             $query->where('category_id', $filters['category_id']);
         }
 
+        // Support for multiple category IDs (for subcategory filtering)
+        if (isset($filters['category_ids']) && !empty($filters['category_ids'])) {
+            $query->whereIn('category_id', $filters['category_ids']);
+        }
+
         if (isset($filters['active_only']) && $filters['active_only'] === true) {
             $query->where('is_active', true);
         }

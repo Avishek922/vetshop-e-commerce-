@@ -12,18 +12,18 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>Welcome to Veterinary Bazaar!</h1>
+            <h1>Welcome to Veterinary Bazzar!</h1>
         </div>
         <div class="content">
             <p>Dear {{ $user->name }},</p>
-            <p>Thank you for joining Veterinary Bazaar, your one-stop shop for all veterinary supplies in Nepal!</p>
+            <p>Thank you for joining Veterinary Bazzar, your one-stop shop for all veterinary supplies in Nepal!</p>
             <p>We are excited to have you with us. You can now browse our extensive catalog of products and manage your orders easily.</p>
             <p>If you have any questions, feel free to reply to this email.</p>
             <p>Happy shopping!</p>
-            <p>Best regards,<br>The Veterinary Bazaar Team</p>
+            <p>Best regards,<br>The Veterinary Bazzar Team</p>
         </div>
         <div class="footer">
-            &copy; {{ date('Y') }} Veterinary Bazaar. All rights reserved.
+            &copy; {{ date('Y') }} Veterinary Bazzar. All rights reserved.
         </div>
     </div>
 </body>

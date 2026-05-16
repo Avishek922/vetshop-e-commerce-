@@ -39,8 +39,8 @@ class TeamMemberController extends Controller
         if ($request->hasFile('photo')) {
             $photo = $request->file('photo');
             $filename = time() . '_' . $photo->getClientOriginalName();
-            $photo->move(public_path('images/team'), $filename);
-            $validated['photo'] = 'images/team/' . $filename;
+            $photo->storeAs('team', $filename, 'public');
+            $validated['photo'] = 'storage/team/' . $filename;
         }
 
         $validated['is_active'] = $request->has('is_active');
@@ -80,8 +80,8 @@ class TeamMemberController extends Controller
 
             $photo = $request->file('photo');
             $filename = time() . '_' . $photo->getClientOriginalName();
-            $photo->move(public_path('images/team'), $filename);
-            $validated['photo'] = 'images/team/' . $filename;
+            $photo->storeAs('team', $filename, 'public');
+            $validated['photo'] = 'storage/team/' . $filename;
         }
 
         $validated['is_active'] = $request->has('is_active');

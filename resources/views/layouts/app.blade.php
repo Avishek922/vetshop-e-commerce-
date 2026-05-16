@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>{{ config('app.name', 'Veterinary Bazaar') }} - Premium Pet Care</title>
+    <title>{{ config('app.name', 'Veterinary Bazzar') }} - Premium Pet Care</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}?v={{ time() }}" class="w-16 h-16 rounded-full">
@@ -59,11 +59,8 @@
                 <div class="flex">
                     <div class="shrink-0 flex items-center">
                         <a href="{{ route('home') }}" class="flex items-center gap-2">
-                             <!-- Brand Logo Icon -->
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-10 h-10 text-primary-600">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z" />
-                            </svg>
-                            <span class="text-2xl font-bold font-sans tracking-tight text-gray-900">Vet<span class="text-primary-600">Bazaar</span></span>
+<img src="{{ asset('images/logo.svg') }}" alt="{{ config('app.name') }}" class="w-10 h-10">
+                            <span class="text-2xl font-bold font-sans tracking-tight text-gray-900">Vet<span class="text-primary-600">Bazzar</span></span>
                         </a>
                     </div>
                     
@@ -243,10 +240,8 @@
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
                 <div class="col-span-1 md:col-span-1">
                     <div class="flex items-center gap-2 mb-4">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8 text-primary-500">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z" />
-                        </svg>
-                        <span class="text-xl font-bold text-white">Vet<span class="text-primary-500">Bazaar</span></span>
+                        <img src="{{ asset('images/logo.svg') }}" alt="{{ config('app.name') }}" class="w-10 h-10">
+                        <span class="text-xl font-bold text-white">Vet<span class="text-primary-500">Bazzar</span></span>
                     </div>
                     <p class="text-sm text-gray-400">Your trusted partner for all veterinary needs. Quality products for your beloved pets.</p>
                 </div>
@@ -276,7 +271,7 @@
                 </div>
             </div>
             <div class="mt-8 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">
-                &copy; {{ date('Y') }} Veterinary Bazaar. All rights reserved.
+                &copy; {{ date('Y') }} Veterinary Bazzar. All rights reserved.
             </div>
         </div>
     </footer>

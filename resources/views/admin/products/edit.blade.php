@@ -1,18 +1,19 @@
 <x-admin-layout>
     <x-slot name="header">Edit Product</x-slot>
 
-    <div class="max-w-4xl mx-auto">
-        <div class="bg-white px-4 py-5 shadow sm:rounded-lg sm:p-6">
-            <div class="md:grid md:grid-cols-3 md:gap-6">
-                <div class="md:col-span-1">
-                    <h3 class="text-lg font-medium leading-6 text-gray-900">Product Information</h3>
+    <form action="{{ route('admin.products.update', $product) }}" method="POST" enctype="multipart/form-data" class="max-w-4xl mx-auto space-y-8 bg-white p-8 rounded-lg shadow">
+        @csrf
+        @method('PUT')
+        
+        <div class="space-y-8">
+            <div>
+                <div>
+                    <h3 class="text-base font-semibold leading-6 text-gray-900">Product Information</h3>
                     <p class="mt-1 text-sm text-gray-500">Update the product details, pricing, and stock status.</p>
                 </div>
-                <div class="mt-5 md:col-span-2 md:mt-0">
-                    <form action="{{ route('admin.products.update', $product) }}" method="POST" enctype="multipart/form-data">
-                        @csrf
-                        @method('PUT')
-                        <div class="grid grid-cols-6                    <!-- Product Name -->
+
+                <div class="mt-6 grid grid-cols-1 gap-y-6 gap-x-4 sm:grid-cols-6">
+                    <!-- Product Name -->
                     <div class="sm:col-span-6">
                         <label for="name" class="block text-sm font-medium text-gray-700">Product Name</label>
                         <input type="text" name="name" id="name" value="{{ old('name', $product->name) }}" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary-500 focus:ring-primary-500 sm:text-sm">
@@ -116,8 +117,8 @@
                          <p class="text-xs text-gray-500">Note: Selling, Buying Price, and Stock are set per variant. Total stock is sum of all variants. Lowest selling price is shown as base price.</p>
                     </div>
 
-                            <!-- Offer Section -->
-                            <div class="col-span-6 border-t border-gray-200 pt-6 mt-6">
+                    <!-- Offer Section -->
+                    <div class="sm:col-span-6 border-t border-gray-200 pt-6 mt-6">
                                 <h3 class="text-base font-semibold text-gray-900 mb-4">Limited Time Offer (applies to all sizes)</h3>
                                 <div class="grid grid-cols-1 gap-y-6 gap-x-4 sm:grid-cols-3">
                                     <div>
@@ -134,63 +135,71 @@
                                         <input type="datetime-local" name="offer_end_date" id="offer_end_date" value="{{ old('offer_end_date', $product->offer_end_date ? $product->offer_end_date->format('Y-m-d\TH:i') : '') }}" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary-500 focus:ring-primary-500 sm:text-sm">
                                     </div>
                                 </div>
-                            </div>
+                    </div>
+                </div>
+            </div>
 
-                            <div class="col-span-6">
-                                <label class="block text-sm font-medium text-gray-700">Current Images</label>
-                                <div class="mt-2 flex gap-4 overflow-x-auto pb-2">
-                                    @if(isset($product->images) && is_array($product->images) && count($product->images) > 0)
-                                        @foreach($product->images as $image)
-                                            <div class="relative h-24 w-24 flex-shrink-0">
-                                                <img src="{{ asset($image) }}" alt="" class="h-24 w-24 rounded-md object-cover">
-                                                <!-- Optional: Delete image button could be added here -->
-                                            </div>
-                                        @endforeach
-                                    @else
-                                        <p class="text-sm text-gray-500 italic">No images uploaded.</p>
-                                    @endif
-                                </div>
-                            </div>
+            <div class="mt-8 pt-8 border-t border-gray-200">
+                <div>
+                    <h3 class="text-base font-semibold leading-6 text-gray-900">Media & Visibility</h3>
+                    <p class="mt-1 text-sm text-gray-500">Upload images and set product visibility.</p>
+                </div>
 
-                            <div class="col-span-6">
-                                <label class="block text-sm font-medium text-gray-700">Upload New Images</label>
-                                <div class="mt-2 flex justify-center rounded-lg border border-dashed border-gray-900/25 px-6 py-10">
-                                    <div class="text-center">
-                                        <svg class="mx-auto h-12 w-12 text-gray-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                            <path fill-rule="evenodd" d="M1.5 6a2.25 2.25 0 012.25-2.25h16.5A2.25 2.25 0 0122.5 6v12a2.25 2.25 0 01-2.25 2.25H3.75A2.25 2.25 0 011.5 18V6zM3 16.06V18c0 .414.336.75.75.75h16.5A.75.75 0 0021 18v-1.94l-2.69-2.689a1.5 1.5 0 00-2.12 0l-.88.879.97.97a.75.75 0 11-1.06 1.06l-5.16-5.159a1.5 1.5 0 00-2.12 0L3 16.061zm10.125-7.81a1.125 1.125 0 112.25 0 1.125 1.125 0 01-2.25 0z" clip-rule="evenodd" />
-                                        </svg>
-                                        <div class="mt-4 flex text-sm leading-6 text-gray-600">
-                                            <label for="file-upload" class="relative cursor-pointer rounded-md bg-white font-semibold text-primary-600 focus-within:outline-none focus-within:ring-2 focus-within:ring-primary-600 focus-within:ring-offset-2 hover:text-primary-500">
-                                                <span>Upload new files</span>
-                                                <input id="file-upload" name="images[]" type="file" class="sr-only" multiple accept="image/*">
-                                            </label>
-                                            <p class="pl-1">to add to existing ones</p>
-                                        </div>
+                <div class="mt-6 grid grid-cols-1 gap-y-6 gap-x-4 sm:grid-cols-6">
+                    <div class="sm:col-span-6">
+                        <label class="block text-sm font-medium text-gray-700">Current Images</label>
+                        <div class="mt-2 flex gap-4 overflow-x-auto pb-2">
+                            @if(isset($product->images) && is_array($product->images) && count($product->images) > 0)
+                                @foreach($product->images as $image)
+                                    <div class="relative h-24 w-24 flex-shrink-0">
+                                        <img src="{{ asset($image) }}" alt="" class="h-24 w-24 rounded-md object-cover">
+                                        <!-- Optional: Delete image button could be added here -->
                                     </div>
-                                </div>
-                            </div>
-                            
-                            <div class="col-span-6 flex items-start">
-                                <div class="flex h-5 items-center">
-                                      <input type="hidden" name="is_active" value="0">
-                                    <input id="is_active" name="is_active" type="checkbox" value="1" {{ $product->is_active ? 'checked' : '' }} class="h-4 w-4 rounded border-gray-300 text-primary-600 focus:ring-primary-600">
-                                </div>
-                                <div class="ml-3 text-sm">
-                                    <label for="is_active" class="font-medium text-gray-700">Active</label>
-                                    <p class="text-gray-500">Product visible in store.</p>
-                                </div>
-                            </div>
+                                @endforeach
+                            @else
+                                <p class="text-sm text-gray-500 italic">No images uploaded.</p>
+                            @endif
                         </div>
+                    </div>
 
-                        <div class="mt-6 flex items-center justify-end gap-x-3">
-                             <a href="{{ route('admin.products.index') }}" class="rounded-md bg-white py-2 px-3 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">Cancel</a>
-                            <button type="submit" class="inline-flex justify-center rounded-md border border-transparent bg-primary-600 py-2 px-4 text-sm font-medium text-white shadow-sm hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2">
-                                Update
-                            </button>
+                    <div class="sm:col-span-6">
+                        <label for="images" class="block text-sm font-medium leading-6 text-gray-900">Upload New Images</label>
+                        <div class="mt-2 flex justify-center rounded-lg border border-dashed border-gray-900/25 px-6 py-10">
+                            <div class="text-center">
+                                <svg class="mx-auto h-12 w-12 text-gray-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M1.5 6a2.25 2.25 0 012.25-2.25h16.5A2.25 2.25 0 0122.5 6v12a2.25 2.25 0 01-2.25 2.25H3.75A2.25 2.25 0 011.5 18V6zM3 16.06V18c0 .414.336.75.75.75h16.5A.75.75 0 0021 18v-1.94l-2.69-2.689a1.5 1.5 0 00-2.12 0l-.88.879.97.97a.75.75 0 11-1.06 1.06l-5.16-5.159a1.5 1.5 0 00-2.12 0L3 16.061zm10.125-7.81a1.125 1.125 0 112.25 0 1.125 1.125 0 01-2.25 0z" clip-rule="evenodd" />
+                                </svg>
+                                <div class="mt-4 flex text-sm leading-6 text-gray-600">
+                                    <label for="file-upload" class="relative cursor-pointer rounded-md bg-white font-semibold text-primary-600 focus-within:outline-none focus-within:ring-2 focus-within:ring-primary-600 focus-within:ring-offset-2 hover:text-primary-500">
+                                        <span>Upload new files</span>
+                                        <input id="file-upload" name="images[]" type="file" class="sr-only" multiple accept="image/*">
+                                    </label>
+                                    <p class="pl-1">to add to existing ones</p>
+                                </div>
+                                <p class="text-xs leading-5 text-gray-600">PNG, JPG, GIF up to 2MB</p>
+                            </div>
                         </div>
-                    </form>
+                    </div>
+
+                    <div class="relative flex items-start sm:col-span-6">
+                        <div class="flex h-6 items-center">
+                            <input type="hidden" name="is_active" value="0">
+                            <input id="is_active" name="is_active" type="checkbox" value="1" {{ $product->is_active ? 'checked' : '' }} class="h-4 w-4 rounded border-gray-300 text-primary-600 focus:ring-primary-600">
+                        </div>
+                        <div class="ml-3 text-sm leading-6">
+                            <label for="is_active" class="font-medium text-gray-900">Active</label>
+                            <p class="text-gray-500">Makes the product visible to customers immediately.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
+
+        <div class="pt-6">
+            <div class="flex justify-center gap-x-3">
+                <a href="{{ route('admin.products.index') }}" class="rounded-md bg-white py-2 px-3 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">Cancel</a>
+                <button type="submit" class="inline-flex justify-center rounded-md bg-primary-600 py-2 px-3 text-sm font-semibold text-white shadow-sm hover:bg-primary-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-600">Update</button>
+            </div>
+        </div>
+    </form>
 </x-admin-layout>

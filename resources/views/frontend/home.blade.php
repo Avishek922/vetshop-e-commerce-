@@ -2,12 +2,12 @@
     <!-- Hero Section -->
     <div class="relative bg-primary-900 overflow-hidden min-h-[500px] flex items-center">
         <div class="absolute inset-0">
-            <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?q=80&w=2070&auto=format&fit=crop" alt="Veterinary Care">
+            <img class="w-full h-full object-cover" src="{{ asset('images/banners/home-banner.jpg') }}" alt="Veterinary Care">
             <div class="absolute inset-0 bg-primary-900/40 mix-blend-multiply"></div>
         </div>
         <div class="relative max-w-7xl mx-auto py-24 px-4 sm:py-32 sm:px-6 lg:px-8">
             <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">We Care for Your Pets <br class="hidden sm:block">Like Family</h1>
-            <p class="mt-6 text-xl text-primary-100 max-w-3xl">Premium veterinary products, specialized foods, and care items delivered right to your doorstep. Trust VetBazaar for quality and reliability.</p>
+            <p class="mt-6 text-xl text-primary-100 max-w-3xl">Premium veterinary products, specialized foods, and care items delivered right to your doorstep. Trust VetBazzar for quality and reliability.</p>
             
             <div class="mt-10 max-w-sm sm:flex sm:max-w-none">
                 <div class="space-y-4 sm:space-y-0 sm:mx-auto sm:inline-grid sm:grid-cols-2 sm:gap-5">

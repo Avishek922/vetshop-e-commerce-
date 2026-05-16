@@ -18,7 +18,7 @@
 </head>
 <body>
     <div class="invoice-box">
-        <div class="invoice-title">VetBazaar Invoice</div>
+        <div class="invoice-title">VetBazzar Invoice</div>
         
         <table cellpadding="0" cellspacing="0">
             <tr class="top">
@@ -26,10 +26,10 @@
                     <table>
                         <tr>
                             <td class="company-info">
-                                <strong>VetBazaar Veterinary Shop</strong><br>
+                                <strong>VetBazzar Veterinary Shop</strong><br>
                                 Birgunj,Parsa,Nepal<br>
                                 Phone: +977-9814295445<br>
-                                Email: support@vetbazaar.com
+                                Email: support@vetbazzar.com
                             </td>
                             <td class="text-right">
                                 <strong>Invoice #:</strong> {{ $order->order_number }}<br>
@@ -85,7 +85,7 @@
         </table>
 
         <div class="footer">
-            Thank you for shopping with VetBazaar!<br>
+            Thank you for shopping with VetBazzar!<br>
             This is a computer generated invoice.
         </div>
     </div>

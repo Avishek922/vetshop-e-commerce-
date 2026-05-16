@@ -29,7 +29,7 @@
             <p>Best regards,<br>The Inventory System</p>
         </div>
         <div class="footer">
-            &copy; {{ date('Y') }} Veterinary Bazaar. All rights reserved.
+            &copy; {{ date('Y') }} Veterinary Bazzar. All rights reserved.
         </div>
     </div>
 </body>

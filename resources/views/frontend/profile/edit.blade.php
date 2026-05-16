@@ -54,7 +54,7 @@
                             </div>
 
                             <!-- Phone -->
-                            <div>
+                            <div class="md:col-span-2">
                                 <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
                                 <input type="text" name="phone" id="phone" value="{{ old('phone', $user->phone) }}"
                                     class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition @error('phone') border-red-500 @enderror">

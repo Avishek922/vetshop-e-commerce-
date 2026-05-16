@@ -20,7 +20,7 @@
         </div>
         <div class="content">
             <p>Hello Admin,</p>
-            <p>A new order has been placed on <strong>Veterinary Bazaar</strong>.</p>
+            <p>A new order has been placed on <strong>Veterinary Bazzar</strong>.</p>
             
             <h3>Order Information:</h3>
             <ul>
@@ -57,7 +57,7 @@
             </div>
         </div>
         <div class="footer">
-            Admin Notification System - Veterinary Bazaar
+            Admin Notification System - Veterinary Bazzar
         </div>
     </div>
 </body>

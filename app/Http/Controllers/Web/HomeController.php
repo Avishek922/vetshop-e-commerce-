@@ -30,25 +30,19 @@ class HomeController extends Controller
 
         // Handle category from slug if coming from category links
         if ($request->has('category')) {
-            $cat = \App\Models\Category::where('slug', $request->get('category'))->first();
+            $cat = \App\Models\Category::where('slug', $request->get('category'))->with('children')->first();
             if ($cat) {
-                $filters['category_id'] = $cat->id;
+                // Get all category IDs including subcategories
+                $categoryIds = $cat->getAllCategoryIds();
+                $filters['category_ids'] = $categoryIds;
+                unset($filters['category_id']); // Remove single category_id filter
             }
         }
 
         $featuredProducts = $this->productRepo->searchProducts($filters);
 
-        // If a category is selected via slug, we sort them to be on top
-        if ($request->has('category') && !$request->has('search')) {
-            $cat = \App\Models\Category::where('slug', $request->get('category'))->first();
-            if ($cat) {
-                // Fetch all and sort to put category products on top
-                $all = $this->productRepo->searchProducts(['active_only' => true]);
-                $featuredProducts = $all->sortByDesc(function($p) use ($cat) {
-                    return $p->category_id == $cat->id;
-                });
-            }
-        } elseif (!$request->hasAny(['search', 'category_id', 'category'])) {
+        // Limit to 8 products on homepage when no filters are applied
+        if (!$request->hasAny(['search', 'category_id', 'category'])) {
             $featuredProducts = $featuredProducts->take(8);
         }
 

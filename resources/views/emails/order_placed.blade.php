@@ -50,10 +50,10 @@
             <p><strong>Payment Method:</strong> {{ $order->payment_method === 'cod' ? 'Cash on Delivery' : 'Online Payment' }}</p>
 
             <p>We will notify you once your order has been shipped!</p>
-            <p>Best regards,<br>The Veterinary Bazaar Team</p>
+            <p>Best regards,<br>The Veterinary Bazzar Team</p>
         </div>
         <div class="footer">
-            &copy; {{ date('Y') }} Veterinary Bazaar. All rights reserved.
+            &copy; {{ date('Y') }} Veterinary Bazzar. All rights reserved.
         </div>
     </div>
 </body>

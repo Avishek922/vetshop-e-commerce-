@@ -1,17 +1,18 @@
 <x-admin-layout>
     <x-slot name="header">Create Product</x-slot>
 
-    <form action="{{ route('admin.products.store') }}" method="POST" enctype="multipart/form-data" class="max-w-4xl mx-auto space-y-8 divide-y divide-gray-200 bg-white p-8 rounded-lg shadow">
+    <form action="{{ route('admin.products.store') }}" method="POST" enctype="multipart/form-data" class="max-w-4xl mx-auto space-y-8 bg-white p-8 rounded-lg shadow">
         @csrf
         
-        <div class="space-y-8 divide-y divide-gray-200">
+        <div class="space-y-8">
             <div>
                 <div>
                     <h3 class="text-base font-semibold leading-6 text-gray-900">Product Information</h3>
                     <p class="mt-1 text-sm text-gray-500">This information will be displayed publicly so be careful what you share.</p>
                 </div>
 
-                <div class="mt-6 grid grid-cols-1                    <!-- Product Name -->
+                <div class="mt-6 grid grid-cols-1 gap-y-6 gap-x-4 sm:grid-cols-6">
+                    <!-- Product Name -->
                     <div class="sm:col-span-6">
                         <label for="name" class="block text-sm font-medium text-gray-700">Product Name</label>
                         <input type="text" name="name" id="name" value="{{ old('name') }}" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary-500 focus:ring-primary-500 sm:text-sm">
@@ -28,7 +29,6 @@
                         </select>
                     </div>
 
-                    <!-- Specifications (JSON) - Keeping as is if needed, or simplified -->
                     <!-- Description -->
                     <div class="sm:col-span-6">
                         <label for="description" class="block text-sm font-medium text-gray-700">Description</label>
@@ -122,7 +122,7 @@
                 </div>
             </div>
 
-            <div class="pt-8">
+            <div class="mt-8 pt-8 border-t border-gray-200">
                 <div>
                     <h3 class="text-base font-semibold leading-6 text-gray-900">Media & Visibility</h3>
                     <p class="mt-1 text-sm text-gray-500">Upload images and set product visibility.</p>
